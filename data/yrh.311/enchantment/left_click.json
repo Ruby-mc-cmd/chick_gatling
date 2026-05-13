@@ -1,0 +1,38 @@
+{
+    "anvil_cost": 0,
+    "description": {
+        "translate": "chick.left_click"
+    },
+    "effects": {
+        "minecraft:post_piercing_attack": [
+            {
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "yrh.311:sys/player/use/shotgun"
+                }
+            }
+        ],
+        "minecraft:damage": [
+            {
+                "effect": {
+                    "type": "minecraft:set",
+                    "value": 0
+                }
+            }
+        ]
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "slots": [
+        "hand"
+    ],
+    "supported_items": [],
+    "weight": 1
+}
